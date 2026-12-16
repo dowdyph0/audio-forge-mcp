@@ -1,0 +1,28 @@
+audio-forge-mcp
+Copyright 2026 dowdyph0
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository contains no model weights. The workers download the following models at
+runtime, each under its own license:
+
+  - MOSS-SoundEffect v2, MOSS-TTS v1.5, MOSS-VoiceGenerator (OpenMOSS Team) - Apache-2.0
+    installed from the fork https://github.com/dowdyph0/MOSS-TTS (branch dgx-spark)
+  - ACE-Step 1.5 (ACE Studio / StepFun) - MIT
+    installed from the fork https://github.com/dowdyph0/ACE-Step-1.5 (branch dgx-spark)
+  - Chatterbox Multilingual (Resemble AI) - MIT; output carries the Perth watermark
+  - Whisper large-v3-turbo (OpenAI) - MIT
+  - Audiobox Aesthetics (Meta) - CC-BY-4.0
+  - DNSMOS via speechmos (Microsoft) - MIT
+  - UTMOSv2 (sarulab-speech) - MIT
+
+The AI-artifact detector shipped in gateway/ai_detector.joblib was trained on features
+extracted from clips of:
+
+  - FSD50K (Fonseca et al., 2022), CC0 and CC-BY clips - https://zenodo.org/records/4060432
+  - Multilingual LibriSpeech (Pratap et al., 2020), CC-BY-4.0
+  - audio generated with the models above
+
+No audio from those datasets is redistributed here; only the trained classifier.
+The built-in voices in gateway/voices/ are synthetic, designed with MOSS-VoiceGenerator
+from text descriptions.

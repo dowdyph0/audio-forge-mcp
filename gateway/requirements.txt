@@ -1,0 +1,10 @@
+mcp[cli]<2
+httpx
+uvicorn
+numpy
+soundfile
+scikit-learn==1.9.1
+librosa
+joblib
+pydantic
+starlette

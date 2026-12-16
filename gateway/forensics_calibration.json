@@ -1,0 +1,478 @@
+{
+ "note": "real = FSD50K CC0/CC-BY (+ 11 locally owned music tracks, not distributed) re-encoded ogg q6; gen = this server's takes",
+ "kinds": {
+  "sfx": {
+   "codecBuzz12_5": {
+    "auc": 0.69,
+    "genHigher": true,
+    "nReal": 1086,
+    "nGen": 271,
+    "real": [
+     0.574,
+     1.348,
+     3.505,
+     9.05,
+     13.298
+    ],
+    "gen": [
+     1.61,
+     5.76,
+     10.1
+    ],
+    "use": false
+   },
+   "codecBuzz25": {
+    "auc": 0.761,
+    "genHigher": true,
+    "nReal": 1086,
+    "nGen": 271,
+    "real": [
+     0.478,
+     1.222,
+     3.21,
+     8.595,
+     14.476
+    ],
+    "gen": [
+     1.93,
+     6.44,
+     13.395
+    ],
+    "use": true,
+    "borderline": 8.595,
+    "reject": 14.476
+   },
+   "codecBuzz50": {
+    "auc": 0.813,
+    "genHigher": true,
+    "nReal": 1086,
+    "nGen": 271,
+    "real": [
+     0.742,
+     1.212,
+     3.245,
+     9.115,
+     17.113
+    ],
+    "gen": [
+     2.52,
+     7.03,
+     16.355
+    ],
+    "use": true,
+    "borderline": 9.115,
+    "reject": 17.113
+   },
+   "holesPct": {
+    "auc": 0.581,
+    "genHigher": true,
+    "nReal": 1230,
+    "nGen": 771,
+    "real": [
+     0.107,
+     0.169,
+     0.307,
+     0.692,
+     1.211
+    ],
+    "gen": [
+     0.151,
+     0.353,
+     0.839
+    ],
+    "use": false
+   },
+   "modPeakAir": {
+    "auc": 0.762,
+    "genHigher": true,
+    "nReal": 1086,
+    "nGen": 271,
+    "real": [
+     2.538,
+     3.027,
+     6.21,
+     14.775,
+     22.636
+    ],
+    "gen": [
+     4.345,
+     10.44,
+     15.47
+    ],
+    "use": false
+   },
+   "modPeakHigh": {
+    "auc": 0.746,
+    "genHigher": true,
+    "nReal": 1086,
+    "nGen": 271,
+    "real": [
+     2.508,
+     2.993,
+     6.14,
+     13.617,
+     21.527
+    ],
+    "gen": [
+     3.365,
+     10.24,
+     15.45
+    ],
+    "use": false
+   },
+   "modPeakMid": {
+    "auc": 0.731,
+    "genHigher": true,
+    "nReal": 1086,
+    "nGen": 271,
+    "real": [
+     2.51,
+     2.882,
+     6.085,
+     13.902,
+     20.844
+    ],
+    "gen": [
+     3.155,
+     9.99,
+     13.17
+    ],
+    "use": false
+   },
+   "preEchoDb": {
+    "auc": 0.585,
+    "genHigher": true,
+    "nReal": 1204,
+    "nGen": 661,
+    "real": [
+     -48.137,
+     -27.185,
+     0.2,
+     2.985,
+     5.9
+    ],
+    "gen": [
+     -27.1,
+     0.6,
+     5.5
+    ],
+    "use": false
+   },
+   "riseMs": {
+    "auc": 0.597,
+    "genHigher": false,
+    "nReal": 1217,
+    "nGen": 748,
+    "real": [
+     0.0,
+     3.0,
+     30.0,
+     35.0,
+     43.92
+    ],
+    "gen": [
+     1.0,
+     24.0,
+     42.65
+    ],
+    "use": false
+   },
+   "tailFlatness": {
+    "auc": 0.523,
+    "genHigher": true,
+    "nReal": 1219,
+    "nGen": 706,
+    "real": [
+     -0.583,
+     -0.354,
+     0.0,
+     0.501,
+     0.771
+    ],
+    "gen": [
+     -0.282,
+     -0.001,
+     0.691
+    ],
+    "use": false
+   },
+   "tailGateDb": {
+    "auc": 0.645,
+    "genHigher": true,
+    "nReal": 1223,
+    "nGen": 714,
+    "real": [
+     3.1,
+     4.4,
+     10.7,
+     24.7,
+     35.334
+    ],
+    "gen": [
+     6.3,
+     14.2,
+     23.9
+    ],
+    "use": false
+   }
+  },
+  "music": {
+   "codecBuzz12_5": {
+    "auc": 0.565,
+    "genHigher": true,
+    "nReal": 239,
+    "nGen": 80,
+    "real": [
+     0.708,
+     1.516,
+     4.62,
+     11.873,
+     18.122
+    ],
+    "gen": [
+     1.899,
+     5.46,
+     11.86
+    ],
+    "use": false
+   },
+   "codecBuzz25": {
+    "auc": 0.751,
+    "genHigher": true,
+    "nReal": 239,
+    "nGen": 80,
+    "real": [
+     0.448,
+     1.329,
+     3.99,
+     9.247,
+     18.122
+    ],
+    "gen": [
+     2.573,
+     7.255,
+     12.579
+    ],
+    "use": true,
+    "borderline": 9.247,
+    "reject": 18.122
+   },
+   "codecBuzz50": {
+    "auc": 0.786,
+    "genHigher": true,
+    "nReal": 239,
+    "nGen": 80,
+    "real": [
+     0.91,
+     1.418,
+     3.96,
+     10.28,
+     17.741
+    ],
+    "gen": [
+     3.23,
+     7.655,
+     13.765
+    ],
+    "use": true,
+    "borderline": 10.28,
+    "reject": 17.741
+   },
+   "hfCoherence": {
+    "auc": 0.816,
+    "genHigher": false,
+    "nReal": 11,
+    "nGen": 80,
+    "real": [
+     0.092,
+     0.119,
+     0.727,
+     0.899,
+     0.915
+    ],
+    "gen": [
+     0.088,
+     0.298,
+     0.681
+    ],
+    "use": true,
+    "borderline": 0.119,
+    "reject": 0.092
+   },
+   "holesPct": {
+    "auc": 0.774,
+    "genHigher": false,
+    "nReal": 279,
+    "nGen": 80,
+    "real": [
+     0.151,
+     0.221,
+     0.443,
+     1.311,
+     1.789
+    ],
+    "gen": [
+     0.204,
+     0.311,
+     0.433
+    ],
+    "use": false
+   },
+   "modPeakAir": {
+    "auc": 0.524,
+    "genHigher": true,
+    "nReal": 239,
+    "nGen": 80,
+    "real": [
+     2.677,
+     3.71,
+     8.14,
+     18.398,
+     28.156
+    ],
+    "gen": [
+     3.657,
+     8.92,
+     15.468
+    ],
+    "use": false
+   },
+   "modPeakHigh": {
+    "auc": 0.517,
+    "genHigher": false,
+    "nReal": 239,
+    "nGen": 80,
+    "real": [
+     2.222,
+     3.783,
+     8.8,
+     19.394,
+     26.34
+    ],
+    "gen": [
+     4.287,
+     8.86,
+     13.833
+    ],
+    "use": false
+   },
+   "modPeakMid": {
+    "auc": 0.675,
+    "genHigher": false,
+    "nReal": 239,
+    "nGen": 80,
+    "real": [
+     2.367,
+     3.279,
+     8.52,
+     18.212,
+     26.743
+    ],
+    "gen": [
+     2.457,
+     6.39,
+     11.97
+    ],
+    "use": false
+   },
+   "preEchoDb": {
+    "auc": 0.585,
+    "genHigher": true,
+    "nReal": 237,
+    "nGen": 80,
+    "real": [
+     -62.216,
+     -30.9,
+     0.3,
+     3.7,
+     6.82
+    ],
+    "gen": [
+     -0.105,
+     0.5,
+     1.305
+    ],
+    "use": false
+   },
+   "riseMs": {
+    "auc": 0.614,
+    "genHigher": true,
+    "nReal": 256,
+    "nGen": 80,
+    "real": [
+     0.0,
+     1.0,
+     22.5,
+     42.125,
+     48.175
+    ],
+    "gen": [
+     7.95,
+     30.0,
+     36.0
+    ],
+    "use": false
+   },
+   "tailFlatness": {
+    "auc": 0.625,
+    "genHigher": false,
+    "nReal": 272,
+    "nGen": 80,
+    "real": [
+     -0.473,
+     -0.244,
+     0.001,
+     0.773,
+     0.885
+    ],
+    "gen": [
+     -0.151,
+     -0.019,
+     0.3
+    ],
+    "use": false
+   },
+   "tailGateDb": {
+    "auc": 0.649,
+    "genHigher": false,
+    "nReal": 275,
+    "nGen": 80,
+    "real": [
+     1.074,
+     2.4,
+     7.9,
+     20.13,
+     33.8
+    ],
+    "gen": [
+     1.89,
+     6.2,
+     12.805
+    ],
+    "use": false
+   }
+  }
+ },
+ "rates": {
+  "sfx": {
+   "real": {
+    "borderline": 6.3,
+    "reject": 1.3
+   },
+   "gen": {
+    "borderline": 11.7,
+    "reject": 1.7
+   }
+  },
+  "music": {
+   "real": {
+    "borderline": 7.1,
+    "reject": 2.1
+   },
+   "gen": {
+    "borderline": 40.0,
+    "reject": 7.5
+   }
+  }
+ }
+}
